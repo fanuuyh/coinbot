@@ -1,6 +1,6 @@
 # 参与贡献
 
-可以先从带 `good first issue` 的 Issue 入手。改动前先在 Issue 描述要修复的现象和复现步骤，PR 请注明测试、适用的应用版本及当前验证限制。
+可以先从带 `good first issue` 的 Issue 入手。改动前先在 Issue 描述要修复的现象和复现步骤，PR 请注明测试、适用的应用版本及当前验证限制。参与本项目即表示遵守 [行为准则](CODE_OF_CONDUCT.md)。
 
 在 Windows PowerShell 使用 Python 3.11 或 3.12。单元测试运行模拟界面，不用接入真机。
 
