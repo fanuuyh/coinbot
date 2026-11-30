@@ -1,0 +1,35 @@
+# Device and environment configuration
+/config.yaml
+/config.local*.yaml
+/.env
+/.env.*
+!/.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+adbkey*
+
+# Device data and local output
+/logs/
+/screenshots/
+*.log
+*.apk
+*.mp4
+
+# Python and build output
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+/build/
+/dist/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

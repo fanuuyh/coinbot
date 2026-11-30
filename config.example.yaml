@@ -1,0 +1,51 @@
+# The sample serial is fictitious. Replace it with the ID from adb devices -l.
+devices:
+  - serial: EXAMPLE-ANDROID-01
+    alias: 示例手机
+    enabled: false
+
+apps:
+  - id: kuaishou_lite
+    minutes: 25
+  - id: douyin_lite
+  - id: toutiao_lite
+  - id: fanqie_ting
+  - id: kuaishou
+    minutes: 25
+
+budget:
+  per_app_seconds: 1200
+
+timing:
+  launch_wait: 12
+  cycle_pause: [90, 180]
+
+schedule:
+  app_order: [kuaishou_lite, douyin_lite, toutiao_lite, fanqie_ting, kuaishou]
+  # Set rounds to 0 to opt in to continuous rotation after the daily tasks.
+  rounds: 1
+  repeat_ads_only: true
+
+safety:
+  auto_resume: true
+  max_consecutive_errors: 3
+  stop_keywords:
+    - 安全验证
+    - 滑块验证
+    - 拖动滑块
+    - 人脸识别
+    - 实名认证
+    - 身份验证
+    - 账号异常
+    - 操作过于频繁
+    - 操作频繁
+    - 环境异常
+    - 验证码
+
+runtime:
+  use_uiautomator2: true
+  fresh_launch: true
+  log_dir: logs
+  screenshot_on_error: true
+  dashboard_port: 18765
+  dashboard_refresh: 3

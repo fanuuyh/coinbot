@@ -1,0 +1,8 @@
+include .env.example
+include CHANGELOG.md CONTRIBUTING.md PRIVACY.md SECURITY.md THIRD_PARTY_NOTICES.md
+include config.example.yaml requirements*.txt requirements-dev.in
+include install_shortcuts.ps1 make_icon.py start.bat stop.bat
+recursive-include assets *.ico
+recursive-include docs *.png
+recursive-include scripts *.py
+recursive-include tests *.py

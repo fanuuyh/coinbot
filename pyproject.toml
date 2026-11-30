@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77", "wheel>=0.45"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coinbot-workbench"
+description = "Local Windows workbench for Android task monitoring and automation"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dynamic = ["version", "dependencies"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+coinbot = "run:main"
+coinbot-stop = "stop:main"
+
+[project.urls]
+Repository = "https://github.com/fanuuyh/coinbot"
+Issues = "https://github.com/fanuuyh/coinbot/issues"
+
+[tool.setuptools]
+py-modules = ["run", "stop"]
+
+[tool.setuptools.dynamic]
+version = {attr = "coinbot.__version__"}
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["coinbot*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+coinbot = ["read_screen.ps1"]
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
