@@ -693,9 +693,9 @@ class OptimizationTests(unittest.TestCase):
 
         ui_dy = self._make_ui(1216, 2640)
         dy = DouyinLite(ui_dy, Mock(observe=False), {})
-        dy_sticky = [Node("金币收益46341", "", "", "", "", False, (171, 187, 473, 227))]
+        dy_sticky = [Node("金币收益25864", "", "", "", "", False, (171, 187, 473, 227))]
         self.assertTrue(dy.is_earnings(dy_sticky))
-        self.assertEqual(dy.balance(dy_sticky), 46341)
+        self.assertEqual(dy.balance(dy_sticky), 25864)
 
         ui_fq = self._make_ui(1440, 3168)
         fq = FanqieTing(ui_fq, Mock(observe=False), {})
