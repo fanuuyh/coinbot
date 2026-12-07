@@ -719,9 +719,9 @@ retry2==0.9.5 \
     # via
     #   adbutils
     #   uiautomator2
-uiautomator2==3.7.1 \
-    --hash=sha256:55ccc16f7c52d3035dbc14e1400524e76510dc353f9fc4a0bfa85bf58c51cc67 \
-    --hash=sha256:e7a21bf0840184c319c79804f7b4f40b8b6b46bc98222da2adff24522bf368fe
+uiautomator2==3.9.0 \
+    --hash=sha256:8aafbf458af7d16e405004a90b3d060ede2375d9d218d40e970525ad1e90ddf5 \
+    --hash=sha256:9199cc52f1bf8d1e38df03ac3bbfa7de08864cec6dbee45d30b5348943107441
     # via -r requirements.txt
 urllib3==2.8.0 \
     --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3 \
